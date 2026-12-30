@@ -10,6 +10,7 @@ export const DEFAULT_STOREFRONT_CATEGORIES = [
   { slug: "accessories", label: "Accessories" },
   { slug: "phones", label: "Mobile Phones" },
   { slug: "storage", label: "Storage Devices" },
+  { slug: "consoles", label: "Consoles" },
   { slug: "others", label: "Other Gadgets" },
 ];
 
@@ -25,6 +26,7 @@ export const DEFAULT_CATEGORY_BRANDS = {
   accessories: ["Logitech", "Microsoft", "Apple", "Samsung", "Anker", "JBL", "Sony", "Razer", "Corsair", "HyperX", "Other"],
   storage: ["Seagate", "Western Digital", "Samsung", "Toshiba", "Kingston", "SanDisk", "Crucial", "Transcend", "Other"],
   printers: ["HP", "Canon", "Epson", "Brother", "Xerox", "Lexmark", "Ricoh", "Kyocera", "Other"],
+  consoles: ["PlayStation", "Xbox", "Nintendo", "Steam Deck", "ROG Ally", "Legion Go", "Sega", "Atari", "Other"],
   others: ["Generic", "Unbranded", "Other", "Multiple"],
 };
 
@@ -172,6 +174,7 @@ export function canonicalCategory(value) {
   if (input.includes("accessor") || input.includes("peripheral")) return "accessories";
   if (input.includes("stor") || input.includes("ssd") || input.includes("drive") || input.includes("hdd")) return "storage";
   if (input.includes("print")) return "printers";
+  if (input.includes("console") || input.includes("playstation") || input.includes("xbox") || input.includes("nintendo")) return "consoles";
   if (input.includes("other") || input.includes("gadget")) return "others";
   return input;
 }

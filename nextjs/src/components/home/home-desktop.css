@@ -269,6 +269,7 @@
 }
 .category-tile__image--laptops-desktops,
 .category-tile__image--others,
+.category-tile__image--consoles,
 .category-tile__image--accessories {
   width: 100% !important;
   height: 100% !important;
@@ -279,6 +280,9 @@
 }
 .category-tile__image--laptops-desktops {
   padding: clamp(6px, 1.2vw, 12px) !important;
+}
+.category-tile__image--consoles {
+  padding: clamp(12px, 1.6vw, 20px) !important;
 }
 .category-tile__fallback {
   background:

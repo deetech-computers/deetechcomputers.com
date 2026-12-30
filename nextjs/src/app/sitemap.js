@@ -10,6 +10,7 @@ const staticRoutes = [
   "/products/accessories",
   "/products/storage",
   "/products/printers",
+  "/products/consoles",
   "/products/others",
   "/about",
   "/developer",

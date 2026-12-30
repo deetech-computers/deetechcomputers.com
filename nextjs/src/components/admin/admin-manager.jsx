@@ -23,6 +23,7 @@ const PRODUCT_CATEGORIES = [
   ["accessories", "Accessories"],
   ["printers", "Printers"],
   ["storage", "Storage Devices"],
+  ["consoles", "Consoles"],
   ["others", "Other Gadgets"],
 ];
 
@@ -34,6 +35,7 @@ const BRANDS_BY_CATEGORY = {
   accessories: ["Logitech", "Microsoft", "Apple", "Samsung", "Anker", "JBL", "Sony", "Razer", "Corsair", "HyperX", "Other"],
   storage: ["Seagate", "Western Digital", "Samsung", "Toshiba", "Kingston", "SanDisk", "Crucial", "Transcend", "Other"],
   printers: ["HP", "Canon", "Epson", "Brother", "Xerox", "Lexmark", "Ricoh", "Kyocera", "Other"],
+  consoles: ["PlayStation", "Xbox", "Nintendo", "Steam Deck", "ROG Ally", "Legion Go", "Sega", "Atari", "Other"],
   others: ["Generic", "Unbranded", "Other", "Multiple"],
 };
 

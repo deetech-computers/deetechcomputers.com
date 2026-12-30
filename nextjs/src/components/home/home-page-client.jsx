@@ -117,6 +117,12 @@ const HOME_CATEGORY_IMAGES = {
     mobileWidth: 340,
     displayWidth: 340,
   },
+  consoles: {
+    src: "/home-edited/consoles.png",
+    mobileSrc: "/home-edited/consoles.png",
+    mobileWidth: 360,
+    displayWidth: 360,
+  },
   others: {
     src: "/home-edited/others-removebg-preview-mobile.png",
     mobileSrc: "/home-edited/others-removebg-preview-mobile.png",
@@ -177,6 +183,10 @@ function isOthersCategory(item) {
 
 function isAccessoriesCategory(item) {
   return canonicalCategory(item?.slug || "") === "accessories";
+}
+
+function isConsolesCategory(item) {
+  return canonicalCategory(item?.slug || "") === "consoles";
 }
 
 function HomeProductsSkeleton() {
@@ -461,7 +471,7 @@ export default function HomePage() {
   const homeSectionsSignature = visibleHomepageSections.map((section) => `${section.key}:${section.allProducts.length}`).join("|");
   const categories = deriveCategories(products);
   const hasCategoryCounts = categories.some((item) => item.count > 0);
-  const featuredCategoryOrder = ["laptops", "phones", "desktops", "accessories", "monitors", "printers", "storage", "others"];
+  const featuredCategoryOrder = ["laptops", "phones", "desktops", "consoles", "accessories", "monitors", "storage", "printers", "others"];
   const orderedCategories = [...categories].sort((a, b) => {
     const featuredIndexA = featuredCategoryOrder.indexOf(a.slug);
     const featuredIndexB = featuredCategoryOrder.indexOf(b.slug);
@@ -479,8 +489,9 @@ export default function HomePage() {
     orderedCategories.find((item) => item.slug === "laptops") ||
     orderedCategories[0] ||
     null;
+  // The showcase grid has six compact slots, so printers and others are left to the shop filters.
   const secondaryCategories = orderedCategories.filter(
-    (item) => item.slug !== featuredCategory?.slug && item.slug !== "others"
+    (item) => item.slug !== featuredCategory?.slug && !["printers", "others"].includes(item.slug)
   );
   const fallbackHeroBanner = {
     imageUrl: "",
@@ -633,7 +644,7 @@ export default function HomePage() {
           loading={isPriority ? "eager" : "lazy"}
           decoding="async"
           fetchPriority={isPriority ? "high" : "low"}
-          className={`category-tile__image${isLaptopDesktopCategory(item) ? " category-tile__image--laptops-desktops" : ""}${isOthersCategory(item) ? " category-tile__image--others" : ""}${isAccessoriesCategory(item) ? " category-tile__image--accessories" : ""}`}
+          className={`category-tile__image${isLaptopDesktopCategory(item) ? " category-tile__image--laptops-desktops" : ""}${isOthersCategory(item) ? " category-tile__image--others" : ""}${isAccessoriesCategory(item) ? " category-tile__image--accessories" : ""}${isConsolesCategory(item) ? " category-tile__image--consoles" : ""}`}
           fallback={<div className={`category-art category-art--${artKey}`} aria-hidden="true" />}
           fallbackClassName="category-tile__fallback"
         />

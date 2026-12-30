@@ -18,6 +18,7 @@ const BRANDS_BY_CATEGORY = {
   accessories: ["Logitech", "Microsoft", "Apple", "Samsung", "Anker", "JBL", "Sony", "Razer", "Corsair", "HyperX", "Other"],
   storage: ["Seagate", "Western Digital", "Samsung", "Toshiba", "Kingston", "SanDisk", "Crucial", "Transcend", "Other"],
   printers: ["HP", "Canon", "Epson", "Brother", "Xerox", "Lexmark", "Ricoh", "Kyocera", "Other"],
+  consoles: ["PlayStation", "Xbox", "Nintendo", "Steam Deck", "ROG Ally", "Legion Go", "Sega", "Atari", "Other"],
   others: ["Generic", "Unbranded", "Other", "Multiple"],
 };
 
@@ -50,6 +51,7 @@ function canonicalCategory(raw) {
   if (v.startsWith("access")) return "accessories";
   if (v.startsWith("stor")) return "storage";
   if (v.startsWith("print")) return "printers";
+  if (v.startsWith("console") || v.startsWith("game console") || v.startsWith("gaming console")) return "consoles";
   if (v.startsWith("other")) return "others";
   return v;
 }

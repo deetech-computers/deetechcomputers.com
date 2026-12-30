@@ -64,7 +64,7 @@ const ADMIN_MENU_ITEMS = [
   { href: "/admin/messages", label: "Messages" },
   { href: "/admin/discounts", label: "Discounts" },
 ];
-const HEADER_CATEGORY_ORDER = ["laptops", "desktops", "phones", "monitors", "accessories", "storage", "others"];
+const HEADER_CATEGORY_ORDER = ["laptops", "desktops", "phones", "monitors", "accessories", "storage", "consoles", "others"];
 const BRAND_FALLBACK = (
   <div className="brand-mark__fallback" aria-label="Deetech Computers">
     DEETECH
@@ -234,6 +234,13 @@ function CategoryIcon({ slug }) {
     return (
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M5 7h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm2 3h4v4H7v-4Zm7 0h3v1.8h-3V10Zm0 3h3v1.8h-3V13Z" fill="currentColor" />
+      </svg>
+    );
+  }
+  if (slug === "consoles") {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fillRule="evenodd" clipRule="evenodd" d="M7.5 6h9a5.5 5.5 0 0 1 5.4 4.6l.9 5.2A2.7 2.7 0 0 1 18 18l-2.2-3H8.2L6 18a2.7 2.7 0 0 1-4.8-2.2l.9-5.2A5.5 5.5 0 0 1 7.5 6ZM7 8.5V10H5.5v1.5H7V13h1.5v-1.5H10V10H8.5V8.5H7Zm8 2.7a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Zm2.5-2.7a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Z" fill="currentColor" />
       </svg>
     );
   }

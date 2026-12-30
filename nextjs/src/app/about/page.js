@@ -11,7 +11,7 @@ const page = {
       blocks: [
         {
           paragraphs: [
-            "We help students, professionals, creators, and businesses choose the right laptops, phones, monitors, accessories, printers, storage devices, and other everyday tech products.",
+            "We help students, professionals, creators, and businesses choose the right laptops, phones, monitors, accessories, printers, storage devices, gaming consoles, and other everyday tech products.",
             "Our approach is simple: honest recommendations, clear pricing, secure payment options, and support that responds quickly.",
           ],
         },
@@ -26,6 +26,7 @@ const page = {
             "Smartphones and mobile devices across multiple price levels",
             "Monitors, accessories, and productivity peripherals",
             "Storage devices and printers for home and office use",
+            "Gaming consoles including PlayStation, Xbox, and Nintendo",
             "After-sales support, warranty guidance, and customer assistance",
           ],
         },

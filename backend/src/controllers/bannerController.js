@@ -12,6 +12,7 @@ function canonicalCategory(value) {
   if (input.includes("accessor") || input.includes("peripheral")) return "accessories";
   if (input.includes("stor") || input.includes("ssd") || input.includes("drive") || input.includes("hdd")) return "storage";
   if (input.includes("print")) return "printers";
+  if (input.includes("console") || input.includes("playstation") || input.includes("xbox") || input.includes("nintendo")) return "consoles";
   if (input.includes("other") || input.includes("gadget")) return "others";
   return input;
 }

@@ -15,6 +15,7 @@ const CATALOG_CATEGORIES = new Set([
   "accessories",
   "printers",
   "storage",
+  "consoles",
   "others",
 ]);
 
