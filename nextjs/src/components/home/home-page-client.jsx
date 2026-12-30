@@ -396,6 +396,15 @@ export default function HomePage() {
         fallback: [],
       }),
     },
+    gaming_consoles: {
+      label: "Gaming Consoles",
+      href: getHomeSectionFilterHref("gaming_consoles", "consoles"),
+      allProducts: buildSectionProducts({
+        sectionKey: "gaming_consoles",
+        allowedCategories: ["consoles"],
+        fallback: [],
+      }),
+    },
     quality_accessories: {
       label: "Quality Accessories",
       href: getHomeSectionFilterHref("quality_accessories", "accessories"),
@@ -439,6 +448,10 @@ export default function HomePage() {
       title: "Smartphones for Every Budget",
       description: "Phone picks across price levels so customers can find the right device for their budget.",
     },
+    gaming_consoles: {
+      title: "Gaming Consoles",
+      description: "PlayStation, Xbox, Nintendo, and more for gaming at home or on the go.",
+    },
     quality_accessories: {
       title: "Quality Accessories",
       description: "Trusted accessories to complete setups, improve productivity, and extend device usability.",
@@ -455,6 +468,7 @@ export default function HomePage() {
     "business_laptops",
     "gaming_laptops",
     "budget_smartphones",
+    "gaming_consoles",
     "quality_accessories",
     "trusted_brands",
   ];

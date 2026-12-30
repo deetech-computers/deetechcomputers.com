@@ -47,6 +47,7 @@ const PROMOTION_FILTERS = [
   { value: "business_laptops", label: "Laptops for work & business" },
   { value: "gaming_laptops", label: "Powerful/Gaming laptops" },
   { value: "budget_smartphones", label: "Smartphones for every budget" },
+  { value: "gaming_consoles", label: "Gaming consoles" },
   { value: "quality_accessories", label: "Quality accessories" },
   { value: "trusted_brands", label: "Shop trusted brands" },
 ];

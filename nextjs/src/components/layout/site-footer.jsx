@@ -177,6 +177,7 @@ export default function SiteFooter() {
         { href: buildProductsHref({ category: "laptops", promotion: "student_laptops", hash: "shop-results" }), label: "Laptops for Students", promotionKey: "student_laptops", promotionCategory: "laptops" },
         { href: buildProductsHref({ category: "laptops", promotion: "business_laptops", hash: "shop-results" }), label: "Laptops for Work & Business", promotionKey: "business_laptops", promotionCategory: "laptops" },
         { href: buildProductsHref({ category: "phones", promotion: "budget_smartphones", hash: "shop-results" }), label: "Smartphones for Every Budget", promotionKey: "budget_smartphones", promotionCategory: "phones" },
+        { href: buildProductsHref({ category: "consoles", promotion: "gaming_consoles", hash: "shop-results" }), label: "Gaming Consoles", promotionKey: "gaming_consoles", promotionCategory: "consoles" },
         { href: buildProductsHref({ category: "accessories", promotion: "quality_accessories", hash: "shop-results" }), label: "Quality Accessories", promotionKey: "quality_accessories", promotionCategory: "accessories" },
         { href: buildProductsHref({ promotion: "trusted_brands", hash: "shop-results" }), label: "Shop Trusted Brands", promotionKey: "trusted_brands" },
         { href: buildProductsHref({ category: "laptops", promotion: "gaming_laptops", hash: "shop-results" }), label: "Powerful / Gaming Laptops", promotionKey: "gaming_laptops", promotionCategory: "laptops" },

@@ -89,6 +89,7 @@ const HOME_SECTION_OPTIONS = [
   ["business_laptops", "Laptops for Work & Business"],
   ["gaming_laptops", "Powerful/Gaming Laptops"],
   ["budget_smartphones", "Smartphones for Every Budget"],
+  ["gaming_consoles", "Gaming Consoles"],
   ["quality_accessories", "Quality Accessories"],
   ["trusted_brands", "Shop Trusted Brands"],
 ];

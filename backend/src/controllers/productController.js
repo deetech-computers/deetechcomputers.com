@@ -29,6 +29,7 @@ const HOME_SECTION_KEYS = new Set([
   "business_laptops",
   "gaming_laptops",
   "budget_smartphones",
+  "gaming_consoles",
   "quality_accessories",
   "trusted_brands",
 ]);
